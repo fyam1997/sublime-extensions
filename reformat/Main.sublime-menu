@@ -1,0 +1,33 @@
+[
+  {
+    "caption": "Preferences",
+    "id": "preferences",
+    "children": [
+      {
+        "caption": "Package Settings",
+        "id": "package-settings",
+        "children": [
+          {
+            "caption": "Reformat",
+            "children": [
+              {
+                "command": "open_file",
+                "args": {
+                  "file": "${packages}/Reformat/reformat.sublime-settings",
+                },
+                "caption": "Settings – Default",
+              },
+              {
+                "command": "open_file",
+                "args": {
+                  "file": "${packages}/User/reformat.sublime-settings",
+                },
+                "caption": "Settings – User",
+              },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+]

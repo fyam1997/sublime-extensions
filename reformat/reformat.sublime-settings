@@ -1,0 +1,60 @@
+{
+  // Command to run prettier. Use {file} as placeholder for the current file path.
+  // Examples:
+  //   "npx prettier --write {file}"
+  //   "prettier --write {file}"
+  //   "node C:\\tools\\prettier\\bin.cjs --write {file}"
+  "command": "npx prettier --write \"{file}\"",
+
+  // Working directory for the command.
+  // Use "{project}" to auto-detect from .git/package.json/.prettierrc.
+  // Set to "" to use the file's parent directory.
+  "working_dir": "{project}",
+
+  // Timeout in seconds before killing prettier.
+  "timeout": 30,
+
+  // Parser to use. Overrides prettier's auto-detection.
+  // Examples: "json", "json5" (requires @prettier/plugin-json5), "babel", "typescript".
+  // Leave blank "" for auto-detect based on file extension.
+  "parser": "",
+
+  // File extensions to format. Unsupported types are silently skipped.
+  "extensions": [
+    ".js",
+    ".jsx",
+    ".mjs",
+    ".cjs",
+    ".ts",
+    ".tsx",
+    ".css",
+    ".scss",
+    ".less",
+    ".html",
+    ".htm",
+    ".json",
+    ".jsonc",
+    ".yaml",
+    ".yml",
+    ".md",
+    ".mdx",
+    ".graphql",
+    ".gql",
+    ".vue",
+    ".svelte",
+    ".sublime-menu",
+    ".sublime-settings",
+    ".sublime-keymap",
+    ".sublime-commands",
+    ".sublime-theme",
+    ".sublime-build",
+    ".sublime-macro",
+    ".sublime-snippet",
+    ".sublime-completions",
+    ".NoDotFiles",
+    ".tmLanguage",
+    ".tmTheme",
+    ".tmPreferences",
+    ".sublime-syntax",
+  ],
+}
